@@ -8,7 +8,6 @@ This project focuses on predicting gallstone disease using a clinical dataset ch
 # 1. Feature Correlation & Redundancy Analysis
 To address the complexity of the 39-feature space, a correlation analysis was conducted. We identified several clusters of high multicollinearity (Pearson correlation |r| > 0.8).
 
-
 ![Correlation heatmap.](figures/correlation_heatmap.png "Correlation heatmap.")
 **Figure 1:** Correlation heatmap, where |r| > 0.6.
 
@@ -72,12 +71,12 @@ After reducing the feature space, we implemented a **Support Vector Classifier (
 
 ![Classification report.](./figures/classification-report.png "Classification report.")
 
-**Table 1:** Classification Report
+**Figure 2:** Classification Report
 
 
 ![Confusion matrix.](./figures/confusion-matrix.png "Confusion matrix.")
 
-**Figure 2:** Confusion matrix.
+**Figure 3:** Confusion matrix.
 
 # References
 
